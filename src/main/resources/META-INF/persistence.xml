@@ -5,15 +5,15 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_1.xsd">
 
 
-<persistence-unit name="message_board" transaction-type="RESOURCE_LOCAL">
-<class>models.Message</class>
+<persistence-unit name="tasklist" transaction-type="RESOURCE_LOCAL">
+<class>models.Task</class>
 <properties>
   <!-- JPA 3.1 では `javax.persistence` ではなく `jakarta.persistence` に変更 -->
   <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
   <property name="jakarta.persistence.jdbc.url" 
-value="jdbc:mysql://localhost/message_board?useSSL=false&amp;allowPublicKeyRetrieval=true"/>
-  <property name="jakarta.persistence.jdbc.user" value="mesuser"/>
-  <property name="jakarta.persistence.jdbc.password" value="mespass"/>
+value="jdbc:mysql://localhost/tasklist?useSSL=false&amp;allowPublicKeyRetrieval=true"/>
+  <property name="jakarta.persistence.jdbc.user" value="taskuser"/>
+  <property name="jakarta.persistence.jdbc.password" value="taskpass"/>
 
 
   <!-- Hibernate 6.x では MySQLDialect を使用 -->
